@@ -1,0 +1,32 @@
+{
+  "ARCHITECTURAL": [
+    "ARCHITECTURAL",
+    "ARCH",
+    "AR",
+    "A",
+    "ID"
+  ],
+  "STRUCTURAL": [
+    "STRUCTURAL",
+    "STRUC",
+    "STR"
+  ],
+  "MECHANICAL": [
+    "MECHANICAL",
+    "MECH",
+    "HVAC"
+  ],
+  "ELECTRICAL": [
+    "ELECTRICAL",
+    "ELEC"
+  ],
+  "PLUMBING": [
+    "PLUMBING",
+    "PLUM"
+  ],
+  "FIRE PROTECTION": [
+    "FIRE PROTECTION",
+    "FIRE PROT",
+    "FIRE"
+  ]
+}
